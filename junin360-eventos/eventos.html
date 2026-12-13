@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080e1b">
+  <title>Eventos en Junín — Junín360</title>
+  <meta name="description" content="Descubrí qué actividades se realizan en Junín: música, deportes, ferias, teatro y cultura.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080e1b;--panel:#111b2d;--panel2:#17243a;--blue:#078cff;--cyan:#18b8ff;--text:#f7f9ff;--muted:#aab6ca;--line:#29364b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",Arial,sans-serif}
+    a{color:inherit;text-decoration:none} button,input{font:inherit}
+    .topbar{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;background:#0b1322eF;border-bottom:1px solid #ffffff12;position:sticky;top:0;z-index:10;backdrop-filter:blur(18px)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:27px;letter-spacing:-1.2px}.brand-mark{width:43px;height:43px;border-radius:15px 15px 15px 4px;background:linear-gradient(145deg,#20c4ff,#0067e8);display:grid;place-items:center;transform:rotate(-8deg);box-shadow:0 7px 25px #008cff55}.brand-mark span{transform:rotate(8deg);font-size:22px}.brand em{font-style:normal;color:var(--cyan)}.tagline{display:block;color:var(--muted);font-size:11px;font-weight:500;letter-spacing:.1px;margin-top:-3px}
+    nav{display:flex;align-items:center;gap:26px;color:#dce5f4;font-size:14px}nav a{transition:.2s}nav a:hover,nav a.active{color:#42baff}.login{border:1px solid #71829d;border-radius:12px;padding:10px 17px}
+    .menu{display:none;background:none;border:0;color:white;font-size:25px}
+    .hero{min-height:475px;position:relative;display:flex;align-items:center;padding:65px 5%;overflow:hidden;background:linear-gradient(90deg,#07101ff5 0%,#07101fce 42%,#07101f22 100%),linear-gradient(0deg,#080e1b 0%,transparent 36%),url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2000&q=85") center 48%/cover}
+    .hero-content{max-width:720px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#74ceff;font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:700}.eyebrow:before{content:"";width:24px;height:2px;background:var(--cyan)}
+    h1{font-size:clamp(54px,8vw,94px);line-height:.98;letter-spacing:-5px;margin:17px 0 15px;font-weight:800}.blue{color:var(--blue)}.hero p{font-size:clamp(17px,2vw,23px);line-height:1.45;color:#e1e8f4;max-width:650px;margin:0 0 27px}.search{display:flex;max-width:650px;background:#101a2bdc;border:1px solid #a7c5e6a8;border-radius:50px;padding:6px;box-shadow:0 12px 35px #0005}.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;padding:0 18px}.search input::placeholder{color:#aab6ca}.search button,.primary{border:0;background:linear-gradient(135deg,#159eff,#0069ee);color:white;font-weight:700;border-radius:40px;padding:13px 26px;cursor:pointer;transition:.2s}.search button:hover,.primary:hover{filter:brightness(1.15);transform:translateY(-1px)}
+    .quick{padding:0 5%;margin-top:-28px;position:relative;z-index:2;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.quick-card{height:142px;border:1px solid #ffffff28;border-radius:17px;overflow:hidden;position:relative;display:flex;align-items:end;padding:17px;background-size:cover;background-position:center;transition:.25s}.quick-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050b18ed,#050b1850 75%)}.quick-card:hover{transform:translateY(-5px);border-color:#159eff}.quick-card div{position:relative}.quick-card .ico{font-size:26px;margin-bottom:5px}.quick-card strong{display:block;font-size:17px}.quick-card small{color:#c6d0e0;font-size:12px}
+    .content{padding:32px 5% 55px;display:grid;grid-template-columns:1.03fr 1.08fr .92fr;gap:18px}.panel{background:linear-gradient(145deg,#141f32,#101827);border:1px solid #ffffff0b;border-radius:18px;padding:19px;min-width:0}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:17px}.panel-head h2{font-size:18px;margin:0;letter-spacing:-.4px}.panel-head a{font-size:12px;color:#25baff;white-space:nowrap}.event{display:grid;grid-template-columns:55px 92px 1fr;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.event:last-child{border:0;padding-bottom:0}.date{background:#202c40;border-radius:12px;text-align:center;padding:8px 3px}.date b{display:block;font-size:22px;line-height:1.1}.date span{font-size:11px;color:var(--muted)}.thumb{height:76px;width:92px;object-fit:cover;border-radius:11px}.event h3,.business h3{font-size:14px;margin:0 0 6px}.meta{font-size:11px;color:#b8c4d6;line-height:1.8}
+    .news-image{height:205px;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(0deg,#050b18df,transparent 75%),url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=80") center/cover}.news-copy{position:absolute;bottom:15px;left:16px;right:16px}.pill{display:inline-block;background:#087fe8;border-radius:30px;padding:5px 11px;font-size:11px;font-weight:700}.news-copy h3{font-size:20px;line-height:1.2;margin:8px 0}.news-copy small{color:#d6deeb}.dots{display:flex;justify-content:center;gap:8px;margin-top:13px}.dots i{width:8px;height:8px;background:#43516a;border-radius:50%}.dots i:first-child{background:#16a5ff}
+    .business{display:flex;gap:13px;align-items:center;background:#080e1b;border-radius:14px;padding:13px;margin-top:8px}.business-logo{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;background:#e9e5dc;color:#171717;font-family:Georgia,serif;font-style:italic;font-size:13px;text-align:center;flex-shrink:0}.business h3{font-size:15px}.verified{color:#21aaff}.business p{margin:0 0 8px;color:#aebbd0;font-size:11px}.business button{border:1px solid #079eff;background:transparent;color:#27baff;border-radius:9px;padding:7px 12px;font-size:11px;cursor:pointer}
+    .section-title{padding:12px 5% 0;display:flex;justify-content:space-between;align-items:end}.section-title h2{font-size:22px;margin:0}.section-title p{margin:5px 0 0;color:var(--muted);font-size:13px}
+    footer{border-top:2px solid #078cff;padding:27px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#aebbd0;font-size:12px;background:#090f1c}.footer-brand{font-size:21px;color:white;font-weight:800}.footer-brand em{font-style:normal;color:var(--cyan)}.footer-links{display:flex;gap:22px;flex-wrap:wrap}.social{font-size:18px;color:#dce8fa;letter-spacing:8px}
+    .notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(100px);background:#15243a;border:1px solid #2c8bd0;color:white;padding:12px 18px;border-radius:12px;z-index:20;transition:.3s;box-shadow:0 10px 30px #0008;font-size:13px}.notice.show{transform:translateX(-50%) translateY(0)}
+    @media(max-width:1050px){nav{gap:14px}.content{grid-template-columns:1fr 1fr}.content .panel:last-child{grid-column:span 2}.quick{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:700px){.topbar{height:70px;padding:0 5%}.brand{font-size:23px}.brand-mark{width:38px;height:38px}nav{display:none;position:absolute;top:69px;left:0;right:0;padding:18px 5%;background:#0b1322;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.login{display:inline-block;text-align:center}.hero{min-height:470px;padding:55px 5%;background-position:58% center}h1{letter-spacing:-3px}.hero p{font-size:17px}.search{border-radius:18px}.search input{padding:0 10px;font-size:13px}.search button{padding:12px 17px}.quick{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:-20px}.quick-card{height:120px;padding:13px}.quick-card:last-child{grid-column:span 2}.content{grid-template-columns:1fr;padding-top:25px}.content .panel:last-child{grid-column:auto}.section-title{display:block}.section-title h2{font-size:20px}footer{align-items:flex-start;flex-direction:column}.footer-links{gap:14px}}
+  
+    /* ===== Sección Eventos (solo diseño visual) ===== */
+    .ev-hero{padding:58px 5% 30px;background:linear-gradient(90deg,#07101ff5 0%,#07101fd6 55%,#07101f77 100%),linear-gradient(0deg,#080e1b 0%,transparent 45%),url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2000&q=85") center 48%/cover}
+    .crumb{font-size:12px;color:var(--muted);margin-bottom:6px}.crumb a:hover{color:#42baff}
+    .ev-hero h1{font-size:clamp(40px,6.5vw,72px);letter-spacing:-3.5px;margin:14px 0 12px}.ev-hero p{font-size:clamp(16px,1.8vw,20px);line-height:1.5;color:#dfe7f4;max-width:640px;margin:0 0 24px}
+    .demo-note{margin:20px 5% 0;padding:12px 16px;border:1px solid #1f6fb3;border-left:4px solid var(--blue);background:#0f2038;border-radius:12px;font-size:12.5px;color:#c9d6ea;line-height:1.6}.demo-note b{color:#fff}.demo-note a{color:#42baff;text-decoration:underline}
+    .filters{padding:26px 5% 0}.f-label{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 10px}
+    .chips{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:20px}.chip{background:var(--panel);border:1px solid var(--line);color:#dce5f4;border-radius:40px;padding:9px 17px;font-size:13px;font-weight:600;cursor:pointer;transition:.2s;white-space:nowrap}.chip:hover{border-color:#159eff;color:#fff}.chip.on{background:linear-gradient(135deg,#159eff,#0069ee);border-color:transparent;color:#fff;box-shadow:0 6px 20px #078cff44}.chip.date{border-radius:13px}
+    .sec{padding:34px 5% 0}.sec-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}.sec-head h2{margin:0;font-size:22px;letter-spacing:-.5px}.sec-head p{margin:5px 0 0;color:var(--muted);font-size:13px}.sec-head .count{color:#25baff;font-size:12px;white-space:nowrap}
+    .tags{display:flex;gap:6px;flex-wrap:wrap}.tag,.star{font-size:11px;font-weight:700;border-radius:30px;padding:5px 11px;background:#087fe8;color:#fff}.tag.free{background:#0c3b2f;color:#5ff0b4;border:1px solid #1f7a5d}.tag.off{background:#2a3446;color:#c1cbdb}.star{background:linear-gradient(135deg,#20c4ff,#0067e8);box-shadow:0 4px 16px #008cff66}
+    .feat-grid{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:1fr 1fr;gap:16px;min-height:470px}.feat{position:relative;overflow:hidden;border-radius:20px;border:1px solid #159eff99;box-shadow:0 18px 50px #078cff26;display:flex;align-items:end;padding:22px;min-height:225px;background:linear-gradient(135deg,#0d3f7a,#0a1a33);transition:.25s}.feat.big{grid-row:span 2;padding:30px}.feat:hover{transform:translateY(-4px);border-color:#42baff}
+    .feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.feat:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,#050b18f5 8%,#050b1866 70%)}.fc{position:relative;z-index:2}.feat h3{font-size:19px;line-height:1.2;margin:11px 0 8px}.feat.big h3{font-size:clamp(24px,3vw,34px);letter-spacing:-1px}.feat p{color:#d4deec;font-size:14px;line-height:1.5;margin:0 0 10px;max-width:560px}.feat .meta{font-size:12px;color:#d4deec}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.ecard{display:flex;flex-direction:column;background:linear-gradient(145deg,#141f32,#101827);border:1px solid #ffffff12;border-radius:18px;overflow:hidden;transition:.25s}.ecard:hover{transform:translateY(-5px);border-color:#159eff;box-shadow:0 14px 34px #0006}
+    .ph{position:relative;height:172px;background:linear-gradient(135deg,#0d3f7a,#0a1a33)}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101827 0%,transparent 55%)}.ph .tags{position:absolute;right:12px;top:12px;z-index:2;justify-content:flex-end;max-width:62%}
+    .db{position:absolute;left:12px;top:12px;z-index:2;background:#0b1322e6;backdrop-filter:blur(8px);border:1px solid #ffffff26;border-radius:12px;padding:6px 11px;text-align:center;line-height:1.15}.db b{display:block;font-size:22px}.db span{font-size:10px;color:#9fd8ff;font-weight:700;letter-spacing:.8px}
+    .eb{padding:6px 17px 17px;display:flex;flex-direction:column;gap:9px;flex:1}.eb h3{font-size:16px;line-height:1.25;margin:0}.eb p{margin:0;color:#aebbd0;font-size:13px;line-height:1.5}.eb .meta{font-size:12px}
+    .ef{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:11px;border-top:1px solid var(--line)}.src{font-size:11px;color:#8393ab}.src:hover{color:#42baff}.more{font-size:12px;color:#25baff;font-weight:700;white-space:nowrap}
+    .ecard.done .ph img{filter:grayscale(1) brightness(.7)}.ecard.done h3{color:#b8c4d6}
+    .dtag{display:inline-block;margin-bottom:14px;border:1px dashed #42baff;color:#74ceff;border-radius:30px;padding:5px 13px;font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase}
+    .detail{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;align-items:start}.d-img{position:relative;height:clamp(230px,34vw,400px);border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#0d3f7a,#0a1a33);border:1px solid #159eff88}.d-img img{width:100%;height:100%;object-fit:cover}.d-img .tags{position:absolute;left:16px;top:16px}
+    .d-main h2{font-size:clamp(26px,3.6vw,40px);letter-spacing:-1.4px;line-height:1.08;margin:20px 0 12px}.d-main p{color:#c6d2e4;font-size:15px;line-height:1.7;margin:0 0 12px}.d-main h4{margin:22px 0 8px;font-size:15px}
+    .info{position:sticky;top:98px}.irow{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.irow:last-of-type{border:0}.irow i{font-style:normal;width:34px;height:34px;border-radius:10px;background:#202c40;display:grid;place-items:center;color:var(--cyan)}.irow small{display:block;color:var(--muted);font-size:11px;letter-spacing:.8px;text-transform:uppercase}.irow strong{font-size:14px;line-height:1.4}
+    .btns{display:grid;gap:10px;margin-top:14px}.btns .primary{width:100%;padding:14px}.ghost{border:1px solid #079eff;background:transparent;color:#27baff;border-radius:40px;padding:12px;font-weight:700;cursor:pointer;transition:.2s}.ghost:hover{background:#079eff1f}
+    .srcs{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}.srcs a{border:1px solid var(--line);background:var(--panel);border-radius:30px;padding:7px 14px;font-size:12px;color:#c9d6ea}.srcs a:hover{border-color:#159eff}
+    @media(max-width:900px){.feat-grid{grid-template-columns:1fr;grid-template-rows:auto}.feat.big{grid-row:auto;min-height:370px}.detail{grid-template-columns:1fr}.info{position:static}}
+    @media(max-width:700px){.ev-hero{padding:40px 5% 24px}.ev-hero h1{letter-spacing:-2px}.chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-5%;padding:2px 5% 6px 0;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chip{flex:none}.sec-head{display:block}.sec-head .count{display:block;margin-top:6px}.grid{grid-template-columns:1fr}.feat.big{padding:22px}}
+  
+    /* ===== Eventos conectados a eventos.json: agenda semanal y estados (mismos tokens visuales) ===== */
+    .upd-note{margin:20px 5% 0;padding:12px 16px;border:1px solid #1f6fb3;border-left:4px solid var(--blue);background:#0f2038;border-radius:12px;font-size:12.5px;color:#c9d6ea;line-height:1.6}.upd-note b{color:#fff}.upd-note a{color:#42baff;text-decoration:underline}.upd-note.warn{border-color:#8a6a1f;border-left-color:#e8b03a;background:#2a2210;color:#f0dcae}.upd-note.in{margin:14px 0 0}
+    .chip:disabled{opacity:.35;cursor:default;pointer-events:none}.datewrap{position:relative;flex:none}.datewrap input{position:absolute;left:0;bottom:0;width:1px;height:1px;opacity:0;pointer-events:none}
+    .wk-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.wk-range{font-size:13px;font-weight:700;color:#dce5f4;min-width:112px;text-align:center}.wk-nav .chip{padding:8px 14px}
+    .wk-strip{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-bottom:14px}
+    .wk-day{background:linear-gradient(145deg,#141f32,#101827);border:1px solid #ffffff12;border-radius:16px;padding:12px 6px 11px;text-align:center;color:var(--text);cursor:pointer;transition:.2s;min-width:0}
+    .wk-day small{display:block;font-size:10px;letter-spacing:1.4px;color:var(--muted);font-weight:700}.wk-day b{display:block;font-size:26px;line-height:1.15;margin:3px 0}.wk-day .n{display:block;font-size:11px;color:#9fd8ff;font-weight:600}.wk-day.none .n{color:#6f7f98;font-weight:500}
+    .wk-day:hover{border-color:#159eff;transform:translateY(-3px)}.wk-day.today b{color:var(--cyan)}
+    .wk-day.on{background:linear-gradient(135deg,#159eff,#0069ee);border-color:transparent;box-shadow:0 6px 20px #078cff44}.wk-day.on small,.wk-day.on .n,.wk-day.on b{color:#fff}
+    .wk-day.past{opacity:.35;pointer-events:none}
+    .wk-ev{color:inherit;transition:.2s}.wk-ev:hover h3{color:#42baff}.wk-ev .date b{font-size:15px}.wk-ev .tags{margin-top:2px}.wk-ev h3{font-size:15px}
+    .tw{position:relative;width:92px;height:76px;border-radius:11px;overflow:hidden;background:linear-gradient(135deg,#0d3f7a,#0a1a33)}.tw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .panel-head .cnt{font-size:12px;color:#25baff;white-space:nowrap}.empty{margin:4px 0;color:var(--muted);font-size:14px;line-height:1.6}
+    .eb p.cl{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.feat p.cl{-webkit-line-clamp:2;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+    .btns a.primary,.btns a.ghost{display:block;text-align:center}.btns a.primary{border-radius:40px;padding:14px;font-weight:700;color:#fff;background:linear-gradient(135deg,#159eff,#0069ee)}.btns a.ghost{padding:12px}
+    .more-wrap{text-align:center;margin-top:22px}.more-wrap .ghost{padding:12px 28px}
+    @media(max-width:700px){.wk-strip{grid-template-columns:repeat(7,minmax(66px,1fr));overflow-x:auto;margin-right:-5%;padding:2px 5% 8px 0;scrollbar-width:none;scroll-snap-type:x proximity}.wk-strip::-webkit-scrollbar{display:none}.wk-day{scroll-snap-align:start}.wk-nav{margin-top:10px}.event.wk-ev{grid-template-columns:50px 78px 1fr;gap:10px}.tw{width:78px;height:68px}}
+    #detalle,#agenda-semanal,#proximos,#eventos-lista{scroll-margin-top:96px}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Junín360 inicio"><span class="brand-mark"><span>⌖</span></span><span>Junín<em>360</em><small class="tagline">Junín en un solo lugar</small></span></a>
+    <button class="menu" id="menuBtn" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+        <a href="../index.html">Inicio</a><a class="active" href="#">Eventos</a><a href="/junin360/junin360-comercios/comercio.html">Comercios</a><a href="../index.html#proyectos">Proyectos</a><a href="../index.html#noticias">Noticias</a><a href="../index.html#descubrir">Descubrí Junín</a><a class="login" href="../index.html#ingresar">Ingresar ↗</a>
+    </nav>
+  </header>
+
+    <main>
+    <section class="ev-hero">
+      <div class="crumb"><a href="index.html">Inicio</a> › Eventos</div>
+      <span class="eyebrow">Agenda de la ciudad</span>
+      <h1>Eventos en <span class="blue">Junín</span></h1>
+      <p>Música, deporte, ferias, teatro y cultura: descubrí qué se hace en Junín esta semana y no te pierdas nada de lo que pasa en la ciudad.</p>
+      <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Buscar por nombre, lugar o artista..." aria-label="Buscar eventos" autocomplete="off"><button>Buscar</button></form>
+    </section>
+    <div class="upd-note" id="updNote" role="status">Cargando la agenda…</div>
+    <noscript><div class="upd-note warn">La agenda de eventos necesita JavaScript para mostrarse.</div></noscript>
+    <section class="filters" aria-label="Filtros">
+      <p class="f-label">Categorías</p><div class="chips" id="chipsCat"><button type="button" class="chip on" data-cat="Todos">Todos</button><button type="button" class="chip" data-cat="Música">Música</button><button type="button" class="chip" data-cat="Deportes">Deportes</button><button type="button" class="chip" data-cat="Ferias">Ferias</button><button type="button" class="chip" data-cat="Teatro">Teatro</button><button type="button" class="chip" data-cat="Cultura">Cultura</button><button type="button" class="chip" data-cat="Otros">Otros</button><button type="button" class="chip" data-cat="Gratuitos">Gratuitos</button></div>
+      <p class="f-label">Fecha</p><div class="chips" id="chipsDate"><button type="button" class="chip date on" data-r="todas">Todas las fechas</button><button type="button" class="chip date" data-r="hoy">Hoy</button><button type="button" class="chip date" data-r="manana">Mañana</button><button type="button" class="chip date" data-r="finde">Este fin de semana</button><button type="button" class="chip date" data-r="semana">Esta semana</button><button type="button" class="chip date" data-r="mes">Este mes</button><span class="datewrap"><button type="button" class="chip date" data-r="fecha" id="chipFecha">▦ Elegir fecha</button><input type="date" id="fechaInput" aria-label="Elegir fecha"></span></div>
+    </section>
+
+    <section class="sec" id="agenda-semanal" aria-label="Agenda semanal">
+      <div class="sec-head"><div><h2>▦ Agenda de la semana</h2><p>Elegí un día para ver qué pasa en Junín.</p></div>
+        <div class="wk-nav"><button type="button" class="chip" id="wkPrev" aria-label="Semana anterior">‹</button><span class="wk-range" id="wkRange"></span><button type="button" class="chip" id="wkNext" aria-label="Semana siguiente">›</button><button type="button" class="chip date" id="wkHoy">Hoy</button></div></div>
+      <div class="wk-strip" id="wkStrip" role="tablist" aria-label="Días de la semana"></div>
+      <div class="panel" id="wkList" aria-live="polite"></div>
+    </section>
+
+    <section class="sec" id="eventos-lista" hidden>
+      <div class="sec-head"><div><h2>★ Eventos destacados</h2><p>Las propuestas que no te podés perder.</p></div></div>
+      <div class="feat-grid" id="featGrid"></div>
+    </section>
+
+    <section class="sec" id="proximos">
+      <div class="sec-head"><div><h2>Próximos eventos</h2><p>Todo lo que viene en Junín, ordenado por fecha.</p></div><span class="count" id="countProx"></span></div>
+      <div class="grid" id="grid"></div>
+      <div class="more-wrap" id="moreWrap" hidden><button type="button" class="ghost" id="moreBtn">Ver más eventos</button></div>
+    </section>
+
+    <section class="sec" id="detalle" hidden></section>
+    <div style="height:55px"></div>
+  </main>
+
+
+  <footer>
+    <div><div class="footer-brand">Junín<em>360</em></div><div>Junín en un solo lugar</div></div>
+    <div class="social" aria-label="Redes sociales">◎ f ▶ ◉</div>
+    <div class="footer-links"><a href="index.html#proyectos">Sobre nosotros</a><a href="index.html#ingresar">Contacto</a><a href="index.html#terminos">Términos y condiciones</a></div>
+    <div>Junín, Buenos Aires ♡</div>
+  </footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+    menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+
+    /* ===== Agenda de eventos: lee eventos.json (lo genera scripts/actualizar_eventos.py) ===== */
+    (function(){
+      'use strict';
+      const TZ='America/Argentina/Buenos_Aires';
+      const DIAS=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'],DIA3=['DOM','LUN','MAR','MIÉ','JUE','VIE','SÁB'];
+      const MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],MES3=['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'];
+      const $=id=>document.getElementById(id);
+      const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      const https=u=>/^https:\/\//i.test(u||'')?u:'';
+      const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+      const hoyISO=()=>new Intl.DateTimeFormat('en-CA',{timeZone:TZ}).format(new Date());
+      const parse=i=>{const p=i.split('-').map(Number);return new Date(Date.UTC(p[0],p[1]-1,p[2],12))};
+      const iso=d=>d.toISOString().slice(0,10);
+      const add=(i,n)=>{const d=parse(i);d.setUTCDate(d.getUTCDate()+n);return iso(d)};
+      const dow=i=>parse(i).getUTCDay();
+      const lunes=i=>add(i,-((dow(i)+6)%7));
+      const dia=i=>+i.slice(8),mes=i=>+i.slice(5,7)-1,diff=(a,b)=>Math.round((parse(a)-parse(b))/864e5);
+      const larga=i=>`${DIAS[dow(i)]} ${dia(i)} de ${MESES[mes(i)]} de ${i.slice(0,4)}`;
+      const corta=i=>`${DIAS[dow(i)]} ${dia(i)} de ${MESES[mes(i)]}`;
+
+      let HOY=hoyISO(),DATA=null,EVS=[];
+      const S={cat:'Todos',rango:'todas',fecha:null,q:'',sem:HOY,dia:HOY,limit:24}; // sem = primer día de la ventana de 7 días (arranca hoy)
+      const fin=e=>e.fecha_fin||e.fecha,ini=e=>e.fecha<HOY?HOY:e.fecha,act=(e,d)=>e.fecha<=d&&fin(e)>=d;
+      const horaTxt=e=>e.hora?`${e.hora} hs`:(e.hora_texto||'Horario a confirmar');
+      const porFecha=(a,b)=>(ini(a)+(a.hora||'99:99')+norm(a.titulo)).localeCompare(ini(b)+(b.hora||'99:99')+norm(b.titulo));
+      const porHora=(a,b)=>(a.hora||'99:99').localeCompare(b.hora||'99:99')||norm(a.titulo).localeCompare(norm(b.titulo));
+
+      function rango(){
+        const h=HOY,lun=lunes(h),dom=add(lun,6);
+        if(S.rango==='hoy')return[h,h];
+        if(S.rango==='manana')return[add(h,1),add(h,1)];
+        if(S.rango==='finde'){const v=add(lun,4);return[v<h?h:v,dom]}
+        if(S.rango==='semana')return[h,dom];
+        if(S.rango==='mes'){const p=h.split('-').map(Number);return[h,iso(new Date(Date.UTC(p[0],p[1],0,12)))]}
+        if(S.rango==='fecha'&&S.fecha)return[S.fecha,S.fecha];
+        return null;
+      }
+      function okCat(e){return S.cat==='Todos'||(S.cat==='Gratuitos'?!!e.gratis:e.categoria===S.cat)}
+      function okQ(e){
+        const t=norm(S.q).split(/\s+/).filter(Boolean);if(!t.length)return true;
+        const hay=norm([e.titulo,e.lugar,e.direccion,e.descripcion,e.categoria].join(' '));
+        return t.every(x=>hay.includes(x));
+      }
+      function okRango(e){const r=rango();return !r||(e.fecha<=r[1]&&fin(e)>=r[0])}
+
+      const img=(e,w)=>https(e.imagen_original)?`<img src="${esc(e.imagen_original)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';
+      const tags=(e,extra)=>`<span class="tag">${esc(e.categoria)}</span>${e.gratis?'<span class="tag free">Gratis</span>':''}${e.fecha<HOY?'<span class="tag off">En curso</span>':''}${extra||''}`;
+      const href=e=>'#ev-'+encodeURIComponent(e.id);
+      const lugarTxt=e=>esc(e.lugar)+(e.direccion?' · '+esc(e.direccion):'');
+
+      function card(e){
+        const d=ini(e);
+        return `<article class="ecard"><div class="ph">${img(e)}<div class="db"><span>${DIA3[dow(d)]}</span><b>${dia(d)}</b><span>${MES3[mes(d)]}</span></div><div class="tags">${tags(e)}</div></div><div class="eb"><h3>${esc(e.titulo)}</h3><div class="meta">◷ ${esc(horaTxt(e))}<br>⌖ ${lugarTxt(e)}</div>${e.descripcion?`<p class="cl">${esc(e.descripcion)}</p>`:''}<div class="ef"><a class="src" href="${esc(https(e.fuente.url))}" target="_blank" rel="noopener noreferrer">Fuente: ${esc(e.fuente.nombre)}</a><a class="more" href="${href(e)}">Ver detalle →</a></div></div></article>`;
+      }
+      function destacado(e,big){
+        const d=ini(e);
+        return `<a class="feat${big?' big':''}" href="${href(e)}">${img(e)}<div class="fc"><div class="tags"><span class="star">★ Destacado</span>${tags(e)}</div><h3>${esc(e.titulo)}</h3>${e.descripcion?`<p class="cl">${esc(e.descripcion)}</p>`:''}<div class="meta">▦ ${DIA3[dow(d)]} ${dia(d)} ${MES3[mes(d)]} &nbsp;·&nbsp; ◷ ${esc(horaTxt(e))}<br>⌖ ${lugarTxt(e)}</div></div></a>`;
+      }
+      function fila(e){
+        return `<a class="event wk-ev" href="${href(e)}"><div class="date"><b>${e.hora?esc(e.hora):'—'}</b><span>${e.hora?'HS':'HORA'}</span></div><div class="tw">${img(e)}</div><div><h3>${esc(e.titulo)}</h3><div class="meta">⌖ ${lugarTxt(e)}${!e.hora&&e.hora_texto?'<br>◷ '+esc(e.hora_texto):''}</div><div class="tags">${tags(e)}</div></div></a>`;
+      }
+
+      function renderSemana(){
+        const evs=EVS.filter(e=>okCat(e)&&okQ(e)),dias=[0,1,2,3,4,5,6].map(i=>add(S.sem,i));
+        $('wkStrip').innerHTML=dias.map(d=>{
+          const n=evs.filter(e=>act(e,d)).length,c=['wk-day'];
+          if(d===S.dia)c.push('on');if(d===HOY)c.push('today');if(d<HOY)c.push('past');if(!n)c.push('none');
+          return `<button type="button" class="${c.join(' ')}" data-d="${d}" role="tab" aria-selected="${d===S.dia}" aria-label="${esc(larga(d))}: ${n} eventos"${d<HOY?' disabled':''}><small>${DIA3[dow(d)]}</small><b>${dia(d)}</b><span class="n">${n?n+(n>1?' eventos':' evento'):'Sin eventos'}</span></button>`;
+        }).join('');
+        const a=dias[0],z=dias[6];
+        $('wkRange').textContent=mes(a)===mes(z)?`${dia(a)} – ${dia(z)} ${MES3[mes(z)].toLowerCase()}`:`${dia(a)} ${MES3[mes(a)].toLowerCase()} – ${dia(z)} ${MES3[mes(z)].toLowerCase()}`;
+        $('wkPrev').disabled=S.sem<=HOY;
+        const max=EVS.reduce((m,e)=>fin(e)>m?fin(e):m,HOY);
+        $('wkNext').disabled=add(S.sem,7)>max;
+        $('wkHoy').disabled=S.sem===HOY&&S.dia===HOY;
+        const lista=evs.filter(e=>act(e,S.dia)).sort(porHora);
+        $('wkList').innerHTML=`<div class="panel-head"><h2>${esc(corta(S.dia))}${S.dia===HOY?' · hoy':''}</h2><span class="cnt">${lista.length} ${lista.length===1?'evento':'eventos'}</span></div>`+
+          (lista.length?lista.map(fila).join(''):`<p class="empty">No hay eventos cargados para este día${(S.cat!=='Todos'||S.q)?' con los filtros elegidos':''}. Probá con otro día de la semana o mirá más abajo todo lo que viene.</p>`);
+      }
+      function renderDestacados(){
+        const prox=EVS.slice().sort(porFecha),pick=prox.filter(e=>e.destacado).slice(0,3);
+        prox.filter(e=>!pick.includes(e)&&https(e.imagen_original)&&e.hora).forEach(e=>{if(pick.length<3)pick.push(e)});
+        $('eventos-lista').hidden=!pick.length;
+        $('featGrid').innerHTML=pick.map((e,i)=>destacado(e,i===0)).join('');
+      }
+      function renderGrid(){
+        const l=EVS.filter(e=>okCat(e)&&okQ(e)&&okRango(e)).sort(porFecha);
+        $('countProx').textContent=`${l.length} ${l.length===1?'evento':'eventos'}`;
+        $('grid').innerHTML=l.length?l.slice(0,S.limit).map(card).join(''):`<div class="panel" style="grid-column:1/-1"><p class="empty">No encontramos eventos con esos filtros.</p><div class="btns"><button type="button" class="ghost" id="clearBtn">Limpiar filtros</button></div></div>`;
+        $('moreWrap').hidden=l.length<=S.limit;
+        const c=$('clearBtn');if(c)c.addEventListener('click',limpiar);
+      }
+      function renderTodo(){renderSemana();renderGrid()}
+
+      function calLink(e){
+        const f=e.fecha.replace(/-/g,'');let dates;
+        if(e.hora){
+          const p=e.hora.split(':').map(Number),h2=p[0]+2,fe=(h2>=24?add(e.fecha,1):e.fecha).replace(/-/g,'');
+          dates=`${f}T${e.hora.replace(':','')}00/${fe}T${String(h2%24).padStart(2,'0')}${String(p[1]).padStart(2,'0')}00`;
+        }else dates=`${f}/${add(fin(e),1).replace(/-/g,'')}`;
+        return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(e.titulo)+'&dates='+dates+'&location='+encodeURIComponent(e.lugar+', Junín')+'&details='+encodeURIComponent('Más información: '+e.fuente.url)+'&ctz='+TZ;
+      }
+      function detalle(e){
+        const fuentes=[e.fuente].concat(e.otras_fuentes||[]).filter(f=>f&&https(f.url));
+        const mapa=https(e.mapa)||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.lugar+', Junín, Buenos Aires');
+        const fecha=e.fecha_fin?`Del ${larga(e.fecha)} al ${larga(e.fecha_fin)}`:larga(e.fecha);
+        const conf=(e.conflictos||[]).map(c=>`${c.campo==='hora'?'el horario':'el lugar'} (${c.valores.map(esc).join(' / ')})`).join(' y ');
+        $('detalle').innerHTML=`<div class="crumb"><a href="#agenda-semanal">Eventos</a> › <a href="#proximos">${esc(e.categoria)}</a> › ${esc(e.titulo)}</div>
+          <div class="detail"><div class="d-main"><div class="d-img">${img(e)}<div class="tags">${e.destacado?'<span class="star">★ Destacado</span>':''}${tags(e)}</div></div>
+          <h2>${esc(e.titulo)}</h2>
+          ${e.descripcion?`<p>${esc(e.descripcion)}</p>`:`<p>Consultá todos los detalles en la fuente original.</p>`}
+          ${conf?`<div class="upd-note warn in"><b>Dato a confirmar:</b> las fuentes no coinciden en ${conf}. Confirmalo con el organizador.</div>`:''}
+          <h4>Fuentes</h4><div class="srcs">${fuentes.map(f=>`<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.nombre)} ↗</a>`).join('')}</div></div>
+          <aside class="panel info">
+            <div class="irow"><i>▦</i><div><small>Fecha</small><strong>${esc(fecha)}</strong></div></div>
+            <div class="irow"><i>◷</i><div><small>Horario</small><strong>${esc(horaTxt(e))}</strong></div></div>
+            <div class="irow"><i>⌖</i><div><small>Lugar</small><strong>${esc(e.lugar)}${e.direccion?'<br>'+esc(e.direccion)+', Junín':''}</strong></div></div>
+            <div class="irow"><i>$</i><div><small>Entrada</small><strong>${e.gratis?'Gratuita':'Consultá en la fuente original'}</strong></div></div>
+            ${e.verificado_en?`<div class="irow"><i>✓</i><div><small>Datos verificados</small><strong>${esc(e.verificado_en.split('-').reverse().join('/'))}</strong></div></div>`:''}
+            <div class="btns"><a class="primary" href="${esc(https(e.fuente.url))}" target="_blank" rel="noopener noreferrer">Ver en la fuente original ↗</a><a class="ghost" href="${esc(mapa)}" target="_blank" rel="noopener noreferrer">Cómo llegar</a><a class="ghost" href="${esc(calLink(e))}" target="_blank" rel="noopener noreferrer">Agregar al calendario</a></div>
+          </aside></div>`;
+      }
+      function ruta(){
+        const m=/^#ev-(.+)$/.exec(location.hash),sec=$('detalle');
+        if(!m||!DATA){sec.hidden=true;return}
+        let id;try{id=decodeURIComponent(m[1])}catch(_){id=m[1]}
+        const e=EVS.find(x=>x.id===id);
+        if(!e){sec.innerHTML='<div class="upd-note warn in">Este evento ya no está en la agenda (puede haber pasado o haber sido retirado). <a href="#proximos">Ver los próximos eventos</a>.</div>';sec.hidden=false;sec.scrollIntoView();return}
+        detalle(e);sec.hidden=false;sec.scrollIntoView({behavior:'smooth'});
+      }
+
+      function nota(){
+        const f=DATA.actualizado,n=$('updNote');let cuando='sin datos';
+        if(f){
+          const corto=f.length<=10,d=corto?parse(f):new Date(f);
+          if(!isNaN(d))cuando=new Intl.DateTimeFormat('es-AR',corto?{timeZone:'UTC',dateStyle:'full'}:{timeZone:TZ,dateStyle:'full',timeStyle:'short',hourCycle:'h23'}).format(d)+(corto?'':' hs');
+        }
+        const caidas=(DATA.fuentes||[]).filter(x=>x.ok===false).map(x=>x.nombre);
+        const nombres=[];EVS.forEach(e=>[e.fuente].concat(e.otras_fuentes||[]).forEach(f=>{if(f&&f.nombre&&!nombres.includes(f.nombre))nombres.push(f.nombre)}));
+        n.className='upd-note'+(caidas.length?' warn':'');
+        n.innerHTML=`<b>Última actualización:</b> ${esc(cuando)}. La agenda se revisa automáticamente cada 6 horas y solo muestra eventos con fecha, lugar y enlace a la fuente.${caidas.length?` <b>${esc(caidas.join(', '))}</b> no respondió en la última revisión: se conservan sus datos anteriores.`:''}${nombres.length?`<br>Fuentes: ${nombres.map(esc).join(' · ')}. Las imágenes pertenecen a sus fuentes. Los datos pueden cambiar: confirmá con cada organizador.`:''}`;
+      }
+
+      function limpiar(){
+        S.cat='Todos';S.rango='todas';S.fecha=null;S.q='';S.limit=24;$('searchInput').value='';
+        document.querySelectorAll('#chipsCat .chip').forEach(b=>b.classList.toggle('on',b.dataset.cat==='Todos'));
+        document.querySelectorAll('#chipsDate .chip').forEach(b=>b.classList.toggle('on',b.dataset.r==='todas'));
+        $('chipFecha').textContent='▦ Elegir fecha';renderTodo();
+      }
+      function irSemana(d){S.sem=d<HOY?HOY:d;S.dia=S.sem;renderSemana()}
+
+      $('chipsCat').addEventListener('click',ev=>{
+        const b=ev.target.closest('.chip');if(!b)return;
+        S.cat=b.dataset.cat;S.limit=24;
+        document.querySelectorAll('#chipsCat .chip').forEach(x=>x.classList.toggle('on',x===b));renderTodo();
+      });
+      $('chipsDate').addEventListener('click',ev=>{
+        const b=ev.target.closest('.chip');if(!b)return;
+        if(b.dataset.r==='fecha'){const i=$('fechaInput');if(i.showPicker){try{i.showPicker();return}catch(_){}}i.focus();i.click();return}
+        S.rango=b.dataset.r;S.fecha=null;S.limit=24;$('chipFecha').textContent='▦ Elegir fecha';
+        document.querySelectorAll('#chipsDate .chip').forEach(x=>x.classList.toggle('on',x===b));renderGrid();
+      });
+      $('fechaInput').addEventListener('change',ev=>{
+        const v=ev.target.value;if(!/^\d{4}-\d{2}-\d{2}$/.test(v))return;
+        S.rango='fecha';S.fecha=v<HOY?HOY:v;S.limit=24;
+        $('chipFecha').textContent=`▦ ${dia(S.fecha)} ${MES3[mes(S.fecha)].toLowerCase()}`;
+        document.querySelectorAll('#chipsDate .chip').forEach(x=>x.classList.toggle('on',x.id==='chipFecha'));
+        S.sem=add(HOY,Math.floor(diff(S.fecha,HOY)/7)*7);S.dia=S.fecha;renderTodo();
+      });
+      $('searchForm').addEventListener('submit',ev=>{ev.preventDefault();S.q=$('searchInput').value.trim();S.limit=24;renderTodo();$('proximos').scrollIntoView({behavior:'smooth'})});
+      $('searchInput').addEventListener('input',ev=>{S.q=ev.target.value.trim();S.limit=24;renderTodo()});
+      $('wkStrip').addEventListener('click',ev=>{const b=ev.target.closest('.wk-day');if(!b||b.disabled)return;S.dia=b.dataset.d;renderSemana()});
+      $('wkPrev').addEventListener('click',()=>irSemana(add(S.sem,-7)));
+      $('wkNext').addEventListener('click',()=>irSemana(add(S.sem,7)));
+      $('wkHoy').addEventListener('click',()=>irSemana(HOY));
+      $('moreBtn').addEventListener('click',()=>{S.limit+=24;renderGrid()});
+      window.addEventListener('hashchange',ruta);
+
+      fetch('eventos.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(d=>{
+        DATA=d||{};HOY=hoyISO();S.sem=HOY;S.dia=HOY;
+        EVS=(Array.isArray(DATA.eventos)?DATA.eventos:[]).filter(e=>e&&e.id&&e.titulo&&e.lugar&&/^\d{4}-\d{2}-\d{2}$/.test(e.fecha||'')&&e.fuente&&https(e.fuente.url)&&fin(e)>=HOY);
+        nota();renderDestacados();renderTodo();ruta();
+      }).catch(err=>{
+        console.error('No se pudo cargar eventos.json',err);
+        const n=$('updNote');n.className='upd-note warn';
+        n.textContent='No pudimos cargar la agenda en este momento. Probá recargar la página en unos minutos.';
+        $('wkList').innerHTML='<p class="empty">La agenda no está disponible por ahora.</p>';
+      });
+    })();
+  </script>
+</body>
+</html>

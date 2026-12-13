@@ -1,0 +1,114 @@
+[
+ {
+  "id": "manual-lavandera-unnoba",
+  "titulo": "Horacio Lavandera y el Cuarteto de Cuerdas de la UNNOBA",
+  "categoria": "Música",
+  "fecha": "2026-12-18",
+  "hora": "20:30",
+  "lugar": "SUM Mario Meoni",
+  "descripcion": "Concierto abierto a la comunidad con el pianista Horacio Lavandera y el Cuarteto de Cuerdas de la UNNOBA. Es a beneficio de las Casitas del Saber: se aceptan donaciones de útiles escolares y material de lectura. Inaugura las celebraciones rumbo a los 25 años de la universidad, creada el 16 de diciembre de 2002.",
+  "imagen_original": "https://storage.googleapis.com/diariodemocracia/uploads/lavandera%20y%20cuarteto.webp",
+  "gratis": false,
+  "destacado": true,
+  "fuente": {
+   "nombre": "Diario Democracia",
+   "url": "https://www.diariodemocracia.com/vida/espectaculos/339004-la-guia-mas-completa-de-espectaculos-y-salidas-en/"
+  },
+  "verificado_en": "2026-12-13"
+ },
+ {
+  "id": "manual-muma-lo-posible",
+  "titulo": "Muestra «Lo Posible», de Verónica Dana",
+  "categoria": "Cultura",
+  "fecha": "2026-12-13",
+  "hora_texto": "17:30 a 20 hs · último día",
+  "lugar": "MUMA · Museo Municipal de Arte",
+  "direccion": "Roque Sáenz Peña 141",
+  "descripcion": "Muestra pictórica que recorre paisajes, escenas cotidianas, espacios urbanos y elementos de la naturaleza de la experiencia personal de la artista. Curaduría de Guillermo Marzullo.",
+  "imagen_original": "https://storage.googleapis.com/diariodemocracia/uploads/veronica%20dana.webp",
+  "gratis": false,
+  "fuente": {
+   "nombre": "Diario Democracia",
+   "url": "https://www.diariodemocracia.com/vida/espectaculos/339004-la-guia-mas-completa-de-espectaculos-y-salidas-en/"
+  },
+  "verificado_en": "2026-12-13"
+ },
+ {
+  "id": "manual-cruce-1200",
+  "titulo": "Cruce 1.200 m en aguas abiertas",
+  "categoria": "Deportes",
+  "fecha": "2026-12-20",
+  "lugar": "Parque Natural Laguna de Gómez",
+  "descripcion": "Forma parte del calendario de actividades de la temporada de verano 2026/27 del Parque Natural Laguna de Gómez, difundido por el Gobierno de Junín.",
+  "imagen_original": "https://laverdadonline.com/wp-content/uploads/2025/10/laguna-1.webp",
+  "gratis": false,
+  "fuente": {
+   "nombre": "Gobierno de Junín (vía La Verdad)",
+   "url": "https://laverdadonline.com/junin-se-prepara-para-recibir-a-turistas-de-todo-el-pais/"
+  },
+  "verificado_en": "2026-12-13",
+  "alias": [
+   "Cruce 1.200 M"
+  ]
+ },
+ {
+  "id": "manual-cruce-2500",
+  "titulo": "Cruce 2.500 m en aguas abiertas",
+  "categoria": "Deportes",
+  "fecha": "2027-01-10",
+  "lugar": "Parque Natural Laguna de Gómez",
+  "descripcion": "Forma parte del calendario de actividades de la temporada de verano 2026/27 del Parque Natural Laguna de Gómez, difundido por el Gobierno de Junín.",
+  "imagen_original": "https://laverdadonline.com/wp-content/uploads/2025/10/laguna-1.webp",
+  "gratis": false,
+  "fuente": {
+   "nombre": "Gobierno de Junín (vía La Verdad)",
+   "url": "https://laverdadonline.com/junin-se-prepara-para-recibir-a-turistas-de-todo-el-pais/"
+  },
+  "verificado_en": "2026-12-13"
+ },
+ {
+  "id": "manual-kayak",
+  "titulo": "Travesía en kayak",
+  "categoria": "Deportes",
+  "fecha": "2027-01-16",
+  "lugar": "Parque Natural Laguna de Gómez",
+  "descripcion": "Forma parte del calendario de actividades de la temporada de verano 2026/27 del Parque Natural Laguna de Gómez, difundido por el Gobierno de Junín.",
+  "imagen_original": "https://laverdadonline.com/wp-content/uploads/2025/10/laguna-1.webp",
+  "gratis": false,
+  "fuente": {
+   "nombre": "Gobierno de Junín (vía La Verdad)",
+   "url": "https://laverdadonline.com/junin-se-prepara-para-recibir-a-turistas-de-todo-el-pais/"
+  },
+  "verificado_en": "2026-12-13"
+ },
+ {
+  "id": "manual-cruce-5000",
+  "titulo": "Cruce 5.000 m en aguas abiertas",
+  "categoria": "Deportes",
+  "fecha": "2027-01-24",
+  "lugar": "Parque Natural Laguna de Gómez",
+  "descripcion": "Forma parte del calendario de actividades de la temporada de verano 2026/27 del Parque Natural Laguna de Gómez, difundido por el Gobierno de Junín.",
+  "imagen_original": "https://laverdadonline.com/wp-content/uploads/2025/10/laguna-1.webp",
+  "gratis": false,
+  "fuente": {
+   "nombre": "Gobierno de Junín (vía La Verdad)",
+   "url": "https://laverdadonline.com/junin-se-prepara-para-recibir-a-turistas-de-todo-el-pais/"
+  },
+  "verificado_en": "2026-12-13"
+ },
+ {
+  "id": "manual-posta-4x1000",
+  "titulo": "Posta acuática 4×1000",
+  "categoria": "Deportes",
+  "fecha": "2027-02-07",
+  "lugar": "Parque Natural Laguna de Gómez",
+  "descripcion": "Forma parte del calendario de actividades de la temporada de verano 2026/27 del Parque Natural Laguna de Gómez, difundido por el Gobierno de Junín.",
+  "imagen_original": "https://laverdadonline.com/wp-content/uploads/2025/10/laguna-1.webp",
+  "gratis": false,
+  "fuente": {
+   "nombre": "Gobierno de Junín (vía La Verdad)",
+   "url": "https://laverdadonline.com/junin-se-prepara-para-recibir-a-turistas-de-todo-el-pais/"
+  },
+  "verificado_en": "2026-12-13"
+ }
+]

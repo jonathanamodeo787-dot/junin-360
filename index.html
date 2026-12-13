@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080e1b">
+  <title>Junín360 — Junín en un solo lugar</title>
+  <meta name="description" content="Eventos, noticias, comercios y proyectos de Junín en un solo lugar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080e1b;--panel:#111b2d;--panel2:#17243a;--blue:#078cff;--cyan:#18b8ff;--text:#f7f9ff;--muted:#aab6ca;--line:#29364b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",Arial,sans-serif}
+    a{color:inherit;text-decoration:none} button,input{font:inherit}
+    .topbar{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;background:#0b1322eF;border-bottom:1px solid #ffffff12;position:sticky;top:0;z-index:10;backdrop-filter:blur(18px)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:27px;letter-spacing:-1.2px}.brand-mark{width:43px;height:43px;border-radius:15px 15px 15px 4px;background:linear-gradient(145deg,#20c4ff,#0067e8);display:grid;place-items:center;transform:rotate(-8deg);box-shadow:0 7px 25px #008cff55}.brand-mark span{transform:rotate(8deg);font-size:22px}.brand em{font-style:normal;color:var(--cyan)}.tagline{display:block;color:var(--muted);font-size:11px;font-weight:500;letter-spacing:.1px;margin-top:-3px}
+    nav{display:flex;align-items:center;gap:26px;color:#dce5f4;font-size:14px}nav a{transition:.2s}nav a:hover,nav a.active{color:#42baff}.login{border:1px solid #71829d;border-radius:12px;padding:10px 17px}
+    .menu{display:none;background:none;border:0;color:white;font-size:25px}
+    .hero{min-height:475px;position:relative;display:flex;align-items:center;padding:65px 5%;overflow:hidden;background:linear-gradient(90deg,#07101ff5 0%,#07101fce 42%,#07101f22 100%),linear-gradient(0deg,#080e1b 0%,transparent 36%),url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2000&q=85") center 48%/cover}
+    .hero-content{max-width:720px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#74ceff;font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:700}.eyebrow:before{content:"";width:24px;height:2px;background:var(--cyan)}
+    h1{font-size:clamp(54px,8vw,94px);line-height:.98;letter-spacing:-5px;margin:17px 0 15px;font-weight:800}.blue{color:var(--blue)}.hero p{font-size:clamp(17px,2vw,23px);line-height:1.45;color:#e1e8f4;max-width:650px;margin:0 0 27px}.search{display:flex;max-width:650px;background:#101a2bdc;border:1px solid #a7c5e6a8;border-radius:50px;padding:6px;box-shadow:0 12px 35px #0005}.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;padding:0 18px}.search input::placeholder{color:#aab6ca}.search button,.primary{border:0;background:linear-gradient(135deg,#159eff,#0069ee);color:white;font-weight:700;border-radius:40px;padding:13px 26px;cursor:pointer;transition:.2s}.search button:hover,.primary:hover{filter:brightness(1.15);transform:translateY(-1px)}
+    .quick{padding:0 5%;margin-top:-28px;position:relative;z-index:2;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.quick-card{height:142px;border:1px solid #ffffff28;border-radius:17px;overflow:hidden;position:relative;display:flex;align-items:end;padding:17px;background-size:cover;background-position:center;transition:.25s}.quick-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050b18ed,#050b1850 75%)}.quick-card:hover{transform:translateY(-5px);border-color:#159eff}.quick-card div{position:relative}.quick-card .ico{font-size:26px;margin-bottom:5px}.quick-card strong{display:block;font-size:17px}.quick-card small{color:#c6d0e0;font-size:12px}
+    .content{padding:32px 5% 55px;display:grid;grid-template-columns:1.03fr 1.08fr .92fr;gap:18px}.panel{background:linear-gradient(145deg,#141f32,#101827);border:1px solid #ffffff0b;border-radius:18px;padding:19px;min-width:0}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:17px}.panel-head h2{font-size:18px;margin:0;letter-spacing:-.4px}.panel-head a{font-size:12px;color:#25baff;white-space:nowrap}.event{display:grid;grid-template-columns:55px 92px 1fr;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.event:last-child{border:0;padding-bottom:0}.date{background:#202c40;border-radius:12px;text-align:center;padding:8px 3px}.date b{display:block;font-size:22px;line-height:1.1}.date span{font-size:11px;color:var(--muted)}.thumb{height:76px;width:92px;object-fit:cover;border-radius:11px}.event h3,.business h3{font-size:14px;margin:0 0 6px}.meta{font-size:11px;color:#b8c4d6;line-height:1.8}
+    .news-image{height:205px;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(0deg,#050b18df,transparent 75%),url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=80") center/cover}.news-copy{position:absolute;bottom:15px;left:16px;right:16px}.pill{display:inline-block;background:#087fe8;border-radius:30px;padding:5px 11px;font-size:11px;font-weight:700}.news-copy h3{font-size:20px;line-height:1.2;margin:8px 0}.news-copy small{color:#d6deeb}.dots{display:flex;justify-content:center;gap:8px;margin-top:13px}.dots i{width:8px;height:8px;background:#43516a;border-radius:50%}.dots i:first-child{background:#16a5ff}
+    .business{display:flex;gap:13px;align-items:center;background:#080e1b;border-radius:14px;padding:13px;margin-top:8px}.business-logo{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;background:#e9e5dc;color:#171717;font-family:Georgia,serif;font-style:italic;font-size:13px;text-align:center;flex-shrink:0}.business h3{font-size:15px}.verified{color:#21aaff}.business p{margin:0 0 8px;color:#aebbd0;font-size:11px}.business button{border:1px solid #079eff;background:transparent;color:#27baff;border-radius:9px;padding:7px 12px;font-size:11px;cursor:pointer}
+    .section-title{padding:12px 5% 0;display:flex;justify-content:space-between;align-items:end}.section-title h2{font-size:22px;margin:0}.section-title p{margin:5px 0 0;color:var(--muted);font-size:13px}
+    footer{border-top:2px solid #078cff;padding:27px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#aebbd0;font-size:12px;background:#090f1c}.footer-brand{font-size:21px;color:white;font-weight:800}.footer-brand em{font-style:normal;color:var(--cyan)}.footer-links{display:flex;gap:22px;flex-wrap:wrap}.social{font-size:18px;color:#dce8fa;letter-spacing:8px}
+    .notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(100px);background:#15243a;border:1px solid #2c8bd0;color:white;padding:12px 18px;border-radius:12px;z-index:20;transition:.3s;box-shadow:0 10px 30px #0008;font-size:13px}.notice.show{transform:translateX(-50%) translateY(0)}
+    @media(max-width:1050px){nav{gap:14px}.content{grid-template-columns:1fr 1fr}.content .panel:last-child{grid-column:span 2}.quick{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:700px){.topbar{height:70px;padding:0 5%}.brand{font-size:23px}.brand-mark{width:38px;height:38px}nav{display:none;position:absolute;top:69px;left:0;right:0;padding:18px 5%;background:#0b1322;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.login{display:inline-block;text-align:center}.hero{min-height:470px;padding:55px 5%;background-position:58% center}h1{letter-spacing:-3px}.hero p{font-size:17px}.search{border-radius:18px}.search input{padding:0 10px;font-size:13px}.search button{padding:12px 17px}.quick{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:-20px}.quick-card{height:120px;padding:13px}.quick-card:last-child{grid-column:span 2}.content{grid-template-columns:1fr;padding-top:25px}.content .panel:last-child{grid-column:auto}.section-title{display:block}.section-title h2{font-size:20px}footer{align-items:flex-start;flex-direction:column}.footer-links{gap:14px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Junín360 inicio"><span class="brand-mark"><span>⌖</span></span><span>Junín<em>360</em><small class="tagline">Junín en un solo lugar</small></span></a>
+    <button class="menu" id="menuBtn" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <a class="active" href="#inicio">Inicio</a><a href="/junin360/junin360-eventos/eventos.html">Eventos</a><a href="/junin360/junin360-comercios/comercio.html">Comercios</a><a href="./junin360-proyectos/proyectos.html">Proyectos</a><a href="./junin360-noticias/noticias.html">Noticias</a><a href="./junin360-descubrir/descubrir.html">Descubrí Junín</a><a class="login" href="#ingresar">Ingresar ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="eyebrow">La ciudad, conectada</span>
+        <h1>Junín<span class="blue">360</span></h1>
+        <p>Eventos, noticias, comercios y mucho más.<br>Todo lo que pasa en Junín, <strong class="blue">en un solo lugar.</strong></p>
+        <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Buscar eventos, comercios, noticias..." aria-label="Buscar en Junín360"><button>Buscar</button></form>
+      </div>
+    </section>
+
+    <section class="quick" id="descubrir" aria-label="Secciones principales">
+      <a class="quick-card" href="./junin360-eventos/eventos.html" style="background-image:url('https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=600&q=80')"><div><div class="ico">▦</div><strong>Eventos</strong><small>No te pierdas nada</small></div></a>
+      <a class="quick-card" href="./junin360-comercios/comercios.html" style="background-image:url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=80')"><div><div class="ico">⌂</div><strong>Comercios</strong><small>Apoyá lo local</small></div></a>
+      <a class="quick-card" href="./junin360-proyectos/proyectos.html" style="background-image:url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80')"><div><div class="ico">✧</div><strong>Proyectos</strong><small>Innovación en Junín</small></div></a>
+      <a class="quick-card" href="./junin360-noticias/noticias.html" style="background-image:url('https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80')"><div><div class="ico">▤</div><strong>Noticias</strong><small>Enterate primero</small></div></a>
+      <a class="quick-card" href="./junin360-descubrir/descubrir.html" style="background-image:url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=600&q=80')"><div><div class="ico">☆</div><strong>Descubrí Junín</strong><small>Conocé más</small></div></a>
+    </section>
+
+    <div class="section-title"><div><h2>Lo que está pasando</h2><p>Una mirada rápida a la actividad de la ciudad.</p></div></div>
+    <section class="content">
+      <article class="panel" id="eventos">
+        <div class="panel-head"><h2>▦ &nbsp;Próximos eventos</h2><a href="#eventos">Ver todos →</a></div>
+        <div class="event"><div class="date"><span>SÁB</span><b>13</b><span>DIC</span></div><img class="thumb" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=300&q=80" alt="Feria al aire libre"><div><h3>Feria de emprendedores</h3><div class="meta">⌖ Plaza principal<br>◷ 16:00 a 22:00 hs</div></div></div>
+        <div class="event"><div class="date"><span>DOM</span><b>14</b><span>DIC</span></div><img class="thumb" src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=300&q=80" alt="Personas corriendo"><div><h3>Actividad deportiva</h3><div class="meta">⌖ Parque de la ciudad<br>◷ 09:00 hs</div></div></div>
+        <p class="meta" style="margin:12px 0 0">Contenido ilustrativo de demostración. Verificá fechas y organizadores antes de publicar.</p>
+      </article>
+
+      <article class="panel" id="noticias">
+        <div class="panel-head"><h2>▤ &nbsp;Noticias destacadas</h2><a href="#noticias">Ver todas →</a></div>
+        <div class="news-image"><div class="news-copy"><span class="pill">Junín</span><h3>Historias, novedades y actualidad de nuestra ciudad</h3><small>Información de medios locales</small></div></div>
+        <div class="dots"><i></i><i></i><i></i></div>
+        <p class="meta">Las noticias deberán enlazar a su medio original y mostrar claramente la fuente.</p>
+      </article>
+
+      <article class="panel" id="comercios">
+        <div class="panel-head"><h2>▣ &nbsp;Comercios destacados</h2><a href="#comercios">Ver todos →</a></div>
+        <div class="business"><div class="business-logo">Tu marca<br>aquí</div><div><h3>Comercio destacado <span class="verified">●</span></h3><p>Perfil comercial · Junín</p><button type="button" class="demoBtn">Ver perfil →</button></div></div>
+        <div class="business"><div class="business-logo">Local<br>360</div><div><h3>Emprendimiento local</h3><p>Producto o servicio · Junín</p><button type="button" class="demoBtn">Ver perfil →</button></div></div>
+        <p class="meta" style="margin:13px 0 0">Los perfiles y verificaciones se habilitarán con registro y revisión.</p>
+      </article>
+
+      <article class="panel" id="proyectos">
+        <div class="panel-head"><h2>✧ &nbsp;Proyectos de Junín</h2><a href="#proyectos">Conocer más →</a></div>
+        <p style="color:#c6d2e4;font-size:14px;line-height:1.6;margin:0">Un espacio para visibilizar ideas, iniciativas, innovación y proyectos que aportan al crecimiento de Junín.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div><div class="footer-brand">Junín<em>360</em></div><div>Junín en un solo lugar</div></div>
+    <div class="social" aria-label="Redes sociales">◎ f ▶ ◉</div>
+    <div class="footer-links"><a href="#proyectos">Sobre nosotros</a><a href="#ingresar">Contacto</a><a href="#terminos">Términos y condiciones</a></div>
+    <div>Junín, Buenos Aires ♡</div>
+  </footer>
+  <div class="notice" id="notice" role="status"></div>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+    menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+    const notice=document.getElementById('notice');
+    function showNotice(message){notice.textContent=message;notice.classList.add('show');clearTimeout(window.noticeTimer);window.noticeTimer=setTimeout(()=>notice.classList.remove('show'),2800)}
+    document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();const q=document.getElementById('searchInput').value.trim();showNotice(q?`La búsqueda de “${q}” estará disponible al conectar los contenidos.`:'Escribí algo para buscar.')});
+    document.querySelectorAll('.demoBtn').forEach(b=>b.addEventListener('click',()=>showNotice('Este perfil es de demostración. La función se conectará más adelante.')));
+  </script>
+</body>
+</html>

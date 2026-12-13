@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080e1b">
+<title>Comercios de Junín — Junín360</title>
+<meta name="description" content="Conocé los comercios de Junín: perfiles, novedades, promociones y publicaciones de cada negocio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="comercios.css"></head>
+<body>
+<div id="top"></div>
+<section class="hero"><div class="crumb"><a href="index.html">Inicio</a> › Comercios</div><span class="eyebrow">Red de comercios</span>
+<h1>Conocé los negocios <span class="blue">de tu ciudad</span></h1>
+<p>Cada comercio tiene su propio perfil, con novedades, promociones, productos y horarios al día. Seguilos y enterate de todo.</p>
+<form class="search" onsubmit="return false"><input id="q" placeholder="Buscar comercios, productos o rubros…" aria-label="Buscar"><button class="primary">Buscar</button></form></section>
+<div class="cats" id="cats"></div>
+
+<main id="main">
+<section class="sec" id="destacados"><div class="sec-head"><div><h2>★ Comercios destacados</h2><p>Perfiles verificados y muy activos esta semana</p></div></div><div class="grid g3" id="dest"></div></section>
+
+<section class="sec"><div class="sec-head"><div><h2>🏷️ Promociones y novedades</h2><p>Lo último que publicaron los negocios</p></div></div><div class="promos" id="promos"></div></section>
+
+<section class="sec" id="nuevos"><div class="sec-head"><div><h2>🆕 Comercios nuevos</h2><p>Se sumaron hace poco a Junín360</p></div></div><div class="grid g3" id="nuevosg"></div></section>
+
+<section class="sec" id="feed"><div class="sec-head"><div><h2>📣 Publicaciones recientes</h2><p>Fotos, videos, productos, eventos y cambios de horario de los comercios</p></div></div><div class="feed" id="feedg"></div></section>
+
+<div class="empty" id="empty">No hay comercios en este rubro todavía. Pronto vas a encontrar más. 🙌</div>
+</main>
+
+<section class="cta"><div><h2>¿Tenés un comercio en Junín?</h2><p>Creá el perfil de tu negocio y publicá novedades, promociones y eventos para que tus vecinos te encuentren.</p></div><button class="primary" data-t="Registro de comercios: próximamente">Sumá tu comercio</button></section>
+<div id="foot"></div>
+<script src="comercios.js"></script>
+<script>
+$("#top").outerHTML=nav();$("#foot").outerHTML=FOOT;
+const all=COMERCIOS,pp=[];all.forEach(c=>c.posts.forEach((p,i)=>pp.push({c,p,i})));
+pp.sort((a,b)=>a.i-b.i);
+let cat="Todos",q="";
+$("#cats").innerHTML=CATS.map(([n,i])=>`<button class="chip${n==="Todos"?" on":""}" data-c="${n}">${i} ${n} <small>${n==="Todos"?all.length:all.filter(c=>c.cat===n).length}</small></button>`).join("");
+function render(){
+ const m=c=>(cat==="Todos"||c.cat===cat)&&(!q||(c.n+c.cat+c.tag+c.desc+c.prod.map(x=>x[0]).join()).toLowerCase().includes(q));
+ const f=all.filter(m);
+ $("#dest").innerHTML=f.filter(c=>c.dest).map(c=>shop(c,"big")).join("");
+ $("#nuevosg").innerHTML=f.filter(c=>c.nuevo).map(c=>shop(c,"mini")).join("");
+ $("#promos").innerHTML=pp.filter(x=>m(x.c)&&["promo","evento","horario","aniversario"].includes(x.p.t)).map(({c,p})=>`<a class="promo" style="${cv(c)}" href="comercio.html?id=${c.id}"><small>${TIPOS[p.t]}</small><div class="big">${p.big||p.yrs&&p.yrs+" años"||p.d&&p.d+" "+p.m||"Nuevo horario"}</div><p>${p.txt}</p><div class="who">${logo(c)} ${c.n}</div></a>`).join("");
+ $("#feedg").innerHTML=pp.filter(x=>m(x.c)).map(({c,p})=>post(c,p)).join("");
+ $$(".sec").forEach(s=>s.style.display=s.querySelector(".grid,.promos,.feed").children.length?"":"none");
+ $("#empty").style.display=f.length?"none":"block"}
+$("#cats").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.c;$$(".chip").forEach(x=>x.classList.toggle("on",x===b));render()};
+$("#q").oninput=e=>{q=e.target.value.trim().toLowerCase();render()};render();
+</script></body></html>

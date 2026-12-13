@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080e1b">
+<title>Perfil de comercio — Junín360</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="comercios.css"></head>
+<body>
+<div id="top"></div><div id="page"></div>
+<section class="sec"><div class="sec-head"><div><h2>Otros comercios de Junín</h2><p>Seguí descubriendo la red</p></div><a href="comercios.html">Ver todos →</a></div><div class="grid g3" id="otros"></div></section>
+<div id="foot"></div>
+<script src="comercios.js"></script>
+<script>
+$("#top").outerHTML=nav();$("#foot").outerHTML=FOOT;
+const id=new URLSearchParams(location.search).get("id"),c=COMERCIOS.find(x=>x.id===id)||COMERCIOS[0];
+document.title=c.n+" — Junín360";
+const dias=["Domingos","Lunes","Martes","Miércoles","Jueves","Viernes","Sábados"];
+$("#page").innerHTML=`<div style="${cv(c)}">
+<div class="pcover"><img src="${U(c.cover,1800)}" alt="Portada de ${c.n}"></div>
+<div class="phead">${logo(c)}<div class="info"><div class="crumb"><a href="index.html">Inicio</a> › <a href="comercios.html">Comercios</a> › ${c.n}</div>
+<h1>${c.n}${ok(c)}</h1><div class="pmeta"><b>${c.ico} ${c.cat}</b><span>📍 ${c.zona}, Junín</span><span class="open">● Abierto ahora</span><span>${(c.posts.reduce((a,p)=>a+p.l,0)*3+210).toLocaleString("es-AR")} seguidores</span></div></div>
+<div class="pact"><button class="primary" data-t="Ahora seguís a ${c.n} (demo)">＋ Seguir</button><button class="primary wa" data-t="Se abriría WhatsApp (demo)">💬 WhatsApp</button><button class="ghost" data-t="Llamando… (demo)">📞 Llamar</button><button class="ghost" data-t="Se abriría el mapa (demo)">🧭 Cómo llegar</button></div></div>
+<div class="tabs" id="tabs"><button class="tab on" data-p="pub">Publicaciones</button><button class="tab" data-p="pro">Productos y servicios</button><button class="tab" data-p="gal">Fotos y videos</button><button class="tab" data-p="inf">Información</button></div>
+<div class="layout"><div>
+ <div class="tabpane on" id="pub">
+  <div class="composer"><small>VISTA DEL COMERCIANTE · DEMO</small><div class="fake">¿Qué novedad querés compartir hoy?</div><div class="types">${Object.values(TIPOS).map(t=>`<span data-t="La publicación real llegará en la próxima etapa">${t}</span>`).join("")}</div></div>
+  <div class="pfeed">${c.posts.map(p=>post(c,p,false)).join("")}</div></div>
+ <div class="tabpane" id="pro"><div class="prods">${c.prod.map(p=>`<div class="pr"><div class="e">${p[3]}</div><b>${p[0]}</b><small>${p[1]}</small><em>${p[2]}</em></div>`).join("")}</div></div>
+ <div class="tabpane" id="gal"><div class="gal">${c.gal.map((g,i)=>`<div class="media" style="${cv(c)}"><img loading="lazy" src="${U(g,i?600:1000)}" alt="">${i===1?'<div class="play"><i>▶</i></div><span class="dur">0:30</span>':""}</div>`).join("")}</div></div>
+ <div class="tabpane" id="inf"><div class="panel"><h2>Sobre ${c.n}</h2><p>${c.desc}</p></div></div>
+</div>
+<aside class="side">
+ <div class="panel"><h3>Sobre el local</h3><p>${c.desc}</p></div>
+ <div class="panel"><h3>📍 Ubicación</h3><div class="map"><span>📍</span><small>Mapa ilustrativo</small></div><p><b>${c.dir}</b><br><span style="color:var(--muted)">${c.zona}, Junín, Buenos Aires</span></p></div>
+ <div class="panel"><h3>🕒 Horarios</h3><div class="rows">${c.hor.map((h,i)=>`<div><span>${h[0]}</span><b${i===0?' class="hoy"':""}>${h[1]}</b></div>`).join("")}</div></div>
+ <div class="panel"><h3>Contacto y redes</h3><div class="links"><a href="#" data-t="Llamando… (demo)"><i>📞</i>${c.tel}</a><a href="#" data-t="Se abriría WhatsApp (demo)"><i>💬</i>${c.wa} · WhatsApp</a><a href="#" data-t="Instagram (demo)"><i>◎</i>${c.ig}</a><a href="#" data-t="Facebook (demo)"><i>f</i>${c.fb}</a>${c.web?`<a href="#" data-t="Sitio web (demo)"><i>🌐</i>${c.web}</a>`:""}</div></div>
+ <div class="panel"><h3>💳 Métodos de pago</h3><div class="pills">${c.pagos.map(p=>`<span>${p}</span>`).join("")}</div></div>
+</aside></div></div>`;
+$("#tabs").onclick=e=>{const b=e.target.closest(".tab");if(!b)return;$$(".tab").forEach(t=>t.classList.toggle("on",t===b));$$(".tabpane").forEach(p=>p.classList.toggle("on",p.id===b.dataset.p))};
+$("#otros").innerHTML=COMERCIOS.filter(x=>x!==c).slice(0,3).map(x=>shop(x,"mini")).join("");
+</script></body></html>

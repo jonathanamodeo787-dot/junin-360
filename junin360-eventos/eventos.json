@@ -1,0 +1,565 @@
+{
+ "actualizado": "2026-12-13T05:29-03:00",
+ "eventos": [
+  {
+   "id": "qgp-1308",
+   "titulo": "Feria de artesanos y productores",
+   "categoria": "Ferias",
+   "fecha": "2026-12-13",
+   "hora": "16:00",
+   "lugar": "Plaza Alem",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20446_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.5872052,-60.9505027",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1308-feria-de-artesanos-y-productores/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1309",
+   "titulo": "Expo Navidad",
+   "categoria": "Ferias",
+   "fecha": "2026-12-13",
+   "hora": "18:00",
+   "lugar": "Plaza Sarmiento",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20447_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.5766785,-60.9463183",
+   "gratis": true,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1309-expo-navidad/"
+   },
+   "verificado_en": "2026-12-13",
+   "direccion": "Siria y Dorrego"
+  },
+  {
+   "id": "qgp-1405",
+   "titulo": "Fin de año en familia",
+   "categoria": "Otros",
+   "fecha": "2026-12-13",
+   "hora": "19:30",
+   "lugar": "Club Atlanta de Morse",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20669_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.7600669,-60.8445036",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1405-fin-de-ano-en-familia/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1279",
+   "titulo": "La carta más triste que he escrito en mi vida",
+   "categoria": "Teatro",
+   "fecha": "2026-12-13",
+   "hora": "20:30",
+   "lugar": "Dadá Club de Arte",
+   "descripcion": "Unipersonal con actuación de Constanza «Conty» Arcos y dirección de Romina Paesani, declarado de interés municipal. Cumple cinco años en escena, con más de 42 funciones en 16 localidades bonaerenses.",
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20403_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.5898362,-60.9502203",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1279-la-carta-mas-triste-que-he-escrito-en-mi-vida/"
+   },
+   "verificado_en": "2026-12-13",
+   "direccion": "Winter 78",
+   "otras_fuentes": [
+    {
+     "nombre": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/vida/espectaculos/339004-la-guia-mas-completa-de-espectaculos-y-salidas-en/"
+    }
+   ]
+  },
+  {
+   "id": "qgp-1168",
+   "titulo": "Show de Cierre de Año Newen",
+   "categoria": "Cultura",
+   "fecha": "2026-12-13",
+   "hora": "20:30",
+   "lugar": "Teatro de la Ranchería",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20176_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.5970964,-60.9429714",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1168-show-de-cierre-de-ano-newen/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-401",
+   "titulo": "Ian Lucas",
+   "categoria": "Música",
+   "fecha": "2026-12-13",
+   "hora": null,
+   "lugar": "Teatro San Carlos",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_19245_cover_2d9C7Fq.webp",
+   "mapa": "https://www.google.com/maps?q=-34.5921865,-60.9437431",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/401-ian-lucas/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "manual-muma-lo-posible",
+   "titulo": "Muestra «Lo Posible», de Verónica Dana",
+   "categoria": "Cultura",
+   "fecha": "2026-12-13",
+   "hora_texto": "17:30 a 20 hs · último día",
+   "lugar": "MUMA · Museo Municipal de Arte",
+   "direccion": "Roque Sáenz Peña 141",
+   "descripcion": "Muestra pictórica que recorre paisajes, escenas cotidianas, espacios urbanos y elementos de la naturaleza de la experiencia personal de la artista. Curaduría de Guillermo Marzullo.",
+   "imagen_original": "https://storage.googleapis.com/diariodemocracia/uploads/veronica%20dana.webp",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Diario Democracia",
+    "url": "https://www.diariodemocracia.com/vida/espectaculos/339004-la-guia-mas-completa-de-espectaculos-y-salidas-en/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1310",
+   "titulo": "Copa Junín de Hockey",
+   "categoria": "Deportes",
+   "fecha": "2026-12-15",
+   "hora": "17:00",
+   "lugar": "Club Social de Junín",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20449_cover.webp",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Circunvalaci%C3%B3n+y+Yanquel%C3%A9n",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1310-copa-junin-de-hockey-2/"
+   },
+   "verificado_en": "2026-12-13",
+   "direccion": "Av. Circunvalación y Yanquelén"
+  },
+  {
+   "id": "qgp-1408",
+   "titulo": "El sonido del color",
+   "categoria": "Música",
+   "fecha": "2026-12-15",
+   "hora": "21:00",
+   "lugar": "CityRock",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20662_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.5853766,-60.9495507",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1408-el-sonido-del-color/"
+   },
+   "verificado_en": "2026-12-13",
+   "otras_fuentes": [
+    {
+     "nombre": "Qué Gran Plan",
+     "url": "https://quegranplan.com/junin/eventos/1317-que-el-canto-se-vuelva-necesario-el-sonido-del-color/"
+    }
+   ],
+   "destacado": false
+  },
+  {
+   "id": "qgp-1410",
+   "titulo": "Día de campo en Morse",
+   "categoria": "Otros",
+   "fecha": "2026-12-17",
+   "hora": null,
+   "lugar": "Club Atlanta de Morse",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20663_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.7600669,-60.8445036",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1410-dia-de-campo-en-morse/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "manual-lavandera-unnoba",
+   "titulo": "Horacio Lavandera y el Cuarteto de Cuerdas de la UNNOBA",
+   "categoria": "Música",
+   "fecha": "2026-12-18",
+   "hora": "20:30",
+   "lugar": "SUM Mario Meoni",
+   "descripcion": "Concierto abierto a la comunidad con el pianista Horacio Lavandera y el Cuarteto de Cuerdas de la UNNOBA. Es a beneficio de las Casitas del Saber: se aceptan donaciones de útiles escolares y material de lectura. Inaugura las celebraciones rumbo a los 25 años de la universidad, creada el 16 de diciembre de 2002.",
+   "imagen_original": "https://storage.googleapis.com/diariodemocracia/uploads/lavandera%20y%20cuarteto.webp",
+   "gratis": false,
+   "destacado": true,
+   "fuente": {
+    "nombre": "Diario Democracia",
+    "url": "https://www.diariodemocracia.com/vida/espectaculos/339004-la-guia-mas-completa-de-espectaculos-y-salidas-en/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1428",
+   "titulo": "Flor Corti",
+   "categoria": "Música",
+   "fecha": "2026-12-18",
+   "hora": "22:00",
+   "lugar": "Lo de Abelo",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/imagen_subida_cover_bqlQkgq.webp",
+   "mapa": "https://www.google.com/maps?q=-34.6210767,-60.9855950",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1428-flor-corti/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1418",
+   "titulo": "Demi Carabajal",
+   "categoria": "Música",
+   "fecha": "2026-12-18",
+   "hora": null,
+   "lugar": "La Negrada, Patio de Retumbos",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20682_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.5944389,-60.9380520",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1418-demi-carabajal/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1416",
+   "titulo": "Torneo de Fútbol Fin de Año",
+   "categoria": "Deportes",
+   "fecha": "2026-12-19",
+   "hora": "20:00",
+   "lugar": "Club Social de Junín",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/local_evento_cover_TWcZekb.webp",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Circunvalaci%C3%B3n+y+Yanquel%C3%A9n",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1416-torneo-de-futbol-fin-de-ano/"
+   },
+   "verificado_en": "2026-12-13",
+   "direccion": "Av. Circunvalación y Yanquelén"
+  },
+  {
+   "id": "qgp-1417",
+   "titulo": "Cena de fin de año",
+   "categoria": "Otros",
+   "fecha": "2026-12-19",
+   "hora": "20:30",
+   "lugar": "Club Los Indios",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/imagen_subida_cover_cT4tUKT.webp",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Borges+186",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1417-cena-de-fin-de-ano/"
+   },
+   "verificado_en": "2026-12-13",
+   "direccion": "Borges 186"
+  },
+  {
+   "id": "qgp-1248",
+   "titulo": "Feria Birrera",
+   "categoria": "Ferias",
+   "fecha": "2026-12-19",
+   "hora": null,
+   "lugar": "Finca Las Antípodas de Junín",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20285_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.6145696,-60.9154714",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1248-feria-birrera/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-804",
+   "titulo": "Gran despedida de año en la peña folklórica de Gonzalo Rosello",
+   "categoria": "Música",
+   "fecha": "2026-12-19",
+   "hora": null,
+   "lugar": "Sociedad Italiana de Junín",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_19764_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.5918042,-60.9484792",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/804-gran-despedida-de-ano-en-la-pena-folklorica-de-gonzalo-rosello/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "manual-cruce-1200",
+   "titulo": "Cruce 1.200 m en aguas abiertas",
+   "categoria": "Deportes",
+   "fecha": "2026-12-20",
+   "lugar": "Parque Natural Laguna de Gómez",
+   "descripcion": "Forma parte del calendario de actividades de la temporada de verano 2026/27 del Parque Natural Laguna de Gómez, difundido por el Gobierno de Junín.",
+   "imagen_original": "https://laverdadonline.com/wp-content/uploads/2025/10/laguna-1.webp",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Gobierno de Junín (vía La Verdad)",
+    "url": "https://laverdadonline.com/junin-se-prepara-para-recibir-a-turistas-de-todo-el-pais/"
+   },
+   "verificado_en": "2026-12-13",
+   "alias": [
+    "Cruce 1.200 M"
+   ],
+   "hora": "09:30",
+   "mapa": "https://www.google.com/maps?q=-34.6222222,-61.1419444",
+   "otras_fuentes": [
+    {
+     "nombre": "Qué Gran Plan",
+     "url": "https://quegranplan.com/junin/eventos/1265-cruce-1200-m/"
+    }
+   ],
+   "destacado": false
+  },
+  {
+   "id": "qgp-1311",
+   "titulo": "Las Morochas en Arena Club Costero",
+   "categoria": "Música",
+   "fecha": "2026-12-20",
+   "hora": "18:00",
+   "lugar": "Arena Club Costero",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20452_cover.webp",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Camino+Costero+Parque+Natural+Laguna+de+G%C3%B3mez",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1311-las-morochas-en-arena-club-costero/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1419",
+   "titulo": "Festival solidario Bule Bule",
+   "categoria": "Otros",
+   "fecha": "2026-12-20",
+   "hora": "19:00",
+   "lugar": "Bule Bule",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20681_cover.webp",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Benito+de+Miguel+474",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1419-festival-solidario-bule-bule/"
+   },
+   "verificado_en": "2026-12-13",
+   "direccion": "Benito de Miguel 474"
+  },
+  {
+   "id": "qgp-1312",
+   "titulo": "Arena Club Costero",
+   "categoria": "Música",
+   "fecha": "2026-12-24",
+   "hora": null,
+   "lugar": "Arena Club Costero",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20450_cover.webp",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Camino+Costero+Parque+Natural+Laguna+de+G%C3%B3mez",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1312-arena-club-costero/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1328",
+   "titulo": "Fiesta retro Fernando Maza DJ",
+   "categoria": "Música",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "lugar": "Agustin Roca",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20465_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.5081320,-60.8626706",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1328-fiesta-retro-fernando-maza-dj/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1329",
+   "titulo": "Junín de Fiesta",
+   "categoria": "Otros",
+   "fecha": "2026-12-27",
+   "hora": "19:30",
+   "lugar": "Ciudad de Junín",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20461_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.5935242,-60.9458745",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1329-junin-de-fiesta/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1313",
+   "titulo": "Arena Club Costero",
+   "categoria": "Otros",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "lugar": "Arena Club Costero",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20451_cover.webp",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Camino+Costero+Parque+Natural+Laguna+de+G%C3%B3mez",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1313-arena-club-costero-2/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1288",
+   "titulo": "Épica - El primer amanecer del 2027",
+   "categoria": "Otros",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "lugar": "Sociedad Rural de Junín",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/imagen_subida_cover_vulroHJ.webp",
+   "mapa": "https://www.google.com/maps?q=-34.6119303,-60.9619905",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1288-epica-el-primer-amanecer-del-2027/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1249",
+   "titulo": "A fuego lento",
+   "categoria": "Otros",
+   "fecha": "2027-01-02",
+   "hora": "21:00",
+   "lugar": "Agustin Roca",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20301_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.5081320,-60.8626706",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1249-a-fuego-lento/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "manual-cruce-2500",
+   "titulo": "Cruce 2.500 m en aguas abiertas",
+   "categoria": "Deportes",
+   "fecha": "2027-01-10",
+   "lugar": "Parque Natural Laguna de Gómez",
+   "descripcion": "Forma parte del calendario de actividades de la temporada de verano 2026/27 del Parque Natural Laguna de Gómez, difundido por el Gobierno de Junín.",
+   "imagen_original": "https://laverdadonline.com/wp-content/uploads/2025/10/laguna-1.webp",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Gobierno de Junín (vía La Verdad)",
+    "url": "https://laverdadonline.com/junin-se-prepara-para-recibir-a-turistas-de-todo-el-pais/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "manual-kayak",
+   "titulo": "Travesía en kayak",
+   "categoria": "Deportes",
+   "fecha": "2027-01-16",
+   "lugar": "Parque Natural Laguna de Gómez",
+   "descripcion": "Forma parte del calendario de actividades de la temporada de verano 2026/27 del Parque Natural Laguna de Gómez, difundido por el Gobierno de Junín.",
+   "imagen_original": "https://laverdadonline.com/wp-content/uploads/2025/10/laguna-1.webp",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Gobierno de Junín (vía La Verdad)",
+    "url": "https://laverdadonline.com/junin-se-prepara-para-recibir-a-turistas-de-todo-el-pais/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "qgp-1330",
+   "titulo": "Actitud Rock and Bike",
+   "categoria": "Música",
+   "fecha": "2027-01-23",
+   "hora": null,
+   "lugar": "Laguna de Gómez",
+   "descripcion": null,
+   "imagen_original": "https://storage.googleapis.com/quegranplan/media/que_plan/events/c1000000-0000-0000-0000-000000000002_20469_cover.webp",
+   "mapa": "https://www.google.com/maps?q=-34.6222222,-61.1419444",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Qué Gran Plan",
+    "url": "https://quegranplan.com/junin/eventos/1330-actitud-rock-and-bike/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "manual-cruce-5000",
+   "titulo": "Cruce 5.000 m en aguas abiertas",
+   "categoria": "Deportes",
+   "fecha": "2027-01-24",
+   "lugar": "Parque Natural Laguna de Gómez",
+   "descripcion": "Forma parte del calendario de actividades de la temporada de verano 2026/27 del Parque Natural Laguna de Gómez, difundido por el Gobierno de Junín.",
+   "imagen_original": "https://laverdadonline.com/wp-content/uploads/2025/10/laguna-1.webp",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Gobierno de Junín (vía La Verdad)",
+    "url": "https://laverdadonline.com/junin-se-prepara-para-recibir-a-turistas-de-todo-el-pais/"
+   },
+   "verificado_en": "2026-12-13"
+  },
+  {
+   "id": "manual-posta-4x1000",
+   "titulo": "Posta acuática 4×1000",
+   "categoria": "Deportes",
+   "fecha": "2027-02-07",
+   "lugar": "Parque Natural Laguna de Gómez",
+   "descripcion": "Forma parte del calendario de actividades de la temporada de verano 2026/27 del Parque Natural Laguna de Gómez, difundido por el Gobierno de Junín.",
+   "imagen_original": "https://laverdadonline.com/wp-content/uploads/2025/10/laguna-1.webp",
+   "gratis": false,
+   "fuente": {
+    "nombre": "Gobierno de Junín (vía La Verdad)",
+    "url": "https://laverdadonline.com/junin-se-prepara-para-recibir-a-turistas-de-todo-el-pais/"
+   },
+   "verificado_en": "2026-12-13"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Qué Gran Plan",
+   "ok": true,
+   "eventos": 24
+  },
+  {
+   "nombre": "Carga manual",
+   "ok": true,
+   "eventos": 7
+  }
+ ]
+}
